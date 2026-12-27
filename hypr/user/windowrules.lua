@@ -9,7 +9,7 @@ hl.window_rule({
 hl.window_rule({
 	match = { class = "^Alacritty$" },
 	float = true,
-	opacity = "0.95 0.85",
+	opacity = "0.98 0.90",
 	rounding = 20,
 	size = { "(monitor_w*0.85)", "(monitor_h*0.85)" },
 })
@@ -22,7 +22,7 @@ hl.window_rule({
 hl.window_rule({
 	match = { class = "^com.mitchellh.ghostty$" },
 	float = true,
-	opacity = "0.95 0.85",
+	opacity = "0.98 0.90",
 	rounding = 20,
 	size = { "(monitor_w*0.85)", "(monitor_h*0.85)" },
 })
@@ -34,13 +34,13 @@ hl.window_rule({
 
 hl.window_rule({
 	workspace = "special:emacs",
-	opacity = "0.95 0.85",
+	opacity = "0.98 0.90",
 })
 
 hl.window_rule({
 	match = { class = "^Emacs$" },
 	float = true,
-	opacity = "0.95 0.85",
+	opacity = "0.98 0.90",
 	rounding = 20,
 	size = { "(monitor_w*0.85)", "(monitor_h*0.85)" },
 })
@@ -66,4 +66,11 @@ hl.window_rule({
 	no_initial_focus = true,
 	move = { "window_w * 2", "0" },
 	-- size = { "(monitor_w*0.70)", "(monitor_h*0.70)" },
+})
+
+hl.window_rule({
+	match = { class = "^vlc$" },
+	float = true,
+	rounding = 20,
+	size = { "(monitor_w*0.90)", "(monitor_h*0.90)" },
 })
